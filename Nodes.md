@@ -1,0 +1,2 @@
+## Node identification
+Motion control bus supports up to 15 slaves connected to the same SPI interface. See specific [Motion Control Bus documentation](http://doc.ingeniamc.com/pages/viewpage.action?pageId=70682569) for further details.
