@@ -1,16 +1,19 @@
-> NOTE: This wiki provides developer documentation for the Motion core library, for IngeniaMC full documentation see [summit project documentation](http://doc.ingeniamc.com/display/SS).
+> NOTE: This wiki provides developer documentation for the Motion core library, for the full Ingenia Motion Control Bus documentation see [summit project documentation](https://doc.ingeniamc.com/display/SS/MCBus+-+Reference+manual).
 
 ##  About this guide
-This wiki provides a documentation of Motion code library, it has been designed to be used inside any kind of software environment: bare-metal and OS based applications.
-This Wiki assumes you have prior experience with C and architecture dependent programming.
+This wiki provides documentation of Motion control bus library. 
+It has been designed to be used inside any kind of software environment: bare-metal and OS-based applications; and over different platforms: low power MCU up to high-performance MPU.
+This Wiki assumes you have prior experience with C and architecture-dependent programming.
 
 ## Index
 
-* [Quickstart guide](https://github.com/ingeniamc/mcblib/wiki/Quickstart)
-* [Modes of operation](https://github.com/ingeniamc/mcblib/wiki/Modes-of-operation)
-* [Nodes](https://github.com/ingeniamc/mcblib/wiki/Nodes)
-* [Messages](https://github.com/ingeniamc/mcblib/wiki/Messages)
-* [CRC](https://github.com/ingeniamc/mcblib/wiki/CRC)
+* [Full Motion Control Bus description](https://doc.ingeniamc.com/display/SS/MCBus+-+Reference+manual)
+* [Quick Start guide](https://github.com/ingeniamc/mcblib/wiki/Quick-Start)
+* [HAL adaptation](https://github.com/ingeniamc/mcblib/wiki/HAL-adaptation)
+* [RTOS vs Bare-metal](https://github.com/ingeniamc/mcblib/wiki/RTOS-vs-BareMetal)
+* [Config and cyclic messages](https://github.com/ingeniamc/mcblib/wiki/Messages)
+* [Enable and disable cyclic mode](https://github.com/ingeniamc/mcblib/wiki/Messages)
+* [CRC implementation](https://github.com/ingeniamc/mcblib/wiki/CRC)
 
 
 
