@@ -1,5 +1,8 @@
-* [Quickstart guide](https://github.com/ingeniamc/mcblib/wiki/Quickstart)
-* [Modes of operation](https://github.com/ingeniamc/mcblib/wiki/Modes-of-operation)
-* [Nodes](https://github.com/ingeniamc/mcblib/wiki/Nodes)
-* [Messages](https://github.com/ingeniamc/mcblib/wiki/Messages)
-* [CRC](https://github.com/ingeniamc/mcblib/wiki/CRC)
+### Index
+
+* [Quick Start guide](https://github.com/ingeniamc/mcblib/wiki/Quick-Start)
+* [HAL adaptation](https://github.com/ingeniamc/mcblib/wiki/HAL-adaptation)
+* [RTOS vs Bare-metal](https://github.com/ingeniamc/mcblib/wiki/RTOS-vs-BareMetal)
+* [Config and cyclic messages](https://github.com/ingeniamc/mcblib/wiki/Messages)
+* [Enable and disable cyclic mode](https://github.com/ingeniamc/mcblib/wiki/Messages)
+* [CRC implementation](https://github.com/ingeniamc/mcblib/wiki/CRC)
