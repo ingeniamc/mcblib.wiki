@@ -10,7 +10,7 @@ This Wiki assumes you have prior experience with C and architecture-dependent pr
 * [Full Motion Control Bus description](https://doc.ingeniamc.com/display/SS/MCBus+-+Reference+manual)
 * [Quick Start guide](https://github.com/ingeniamc/mcblib/wiki/Quick-Start)
 * [HAL adaptation](https://github.com/ingeniamc/mcblib/wiki/HAL-adaptation)
-* [RTOS vs Bare-metal](https://github.com/ingeniamc/mcblib/wiki/RTOS-vs-BareMetal)
+* [RTOS vs Bare-metal](https://github.com/ingeniamc/mcblib/wiki/RTOS-vs-Bare-Metal)
 * [Config and cyclic messages](https://github.com/ingeniamc/mcblib/wiki/Messages)
 * [Enable and disable cyclic mode](https://github.com/ingeniamc/mcblib/wiki/Messages)
 * [CRC implementation](https://github.com/ingeniamc/mcblib/wiki/CRC)
