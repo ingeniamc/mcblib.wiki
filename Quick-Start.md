@@ -1,9 +1,9 @@
 MCBLib is a C based library, that provides a communication application between a master and multiple IngeniaMC Drives.
-It is based in [Ingenia MCB protocol](http://doc.ingeniamc.com/pages/viewpage.action?pageId=70682569).
+It is based in [Ingenia MCB protocol](https://doc.ingeniamc.com/display/SS/MCBus+-+Reference+manual).
 This Quickstart will walk you through first contact with the library, and how to install and configure.
 
 ## Creating a new application the easy way
-Clone the library into your project, and implement the functions defined in the header file `mcb_usr.h`, with the architecture dependent code, for example:
+Clone the library into your project, and implement the functions defined in the header file `mcb_usr.h`, with the architecture-dependent code, for example:
 
 ```
 void Mcb_IntfSPITransfer(uint16_t u16Id, uint16_t* pu16In, uint16_t* pu16Out, uint16_t u16Sz)
