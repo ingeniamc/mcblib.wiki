@@ -118,6 +118,7 @@ MCB protocol has been designed to decrease the utilization of the CPU as much as
 
 **Should be overwritten by the user?**: No
 
+Version 0.4.8 or higher.
 This function process the received cyclic buffer.
 
 It **must** be called in the user files and it is highly recommended to add it inside the transfer complete event from the communication interface used.  
@@ -137,8 +138,6 @@ Deprecated
 **Definition:** mcb_usr.c
 
 **Should be overwritten by the user?**: Yes
-
-Version 0.4.8 or higher.
 
 The library is designed to be used in both RTOS and Bare-metal solutions. Furthermore, it supports multi-slave architectures. So when the complexity of the code increases the concurrency issue between task/process increases too.
 
