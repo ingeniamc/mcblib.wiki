@@ -138,6 +138,8 @@ Deprecated
 
 **Should be overwritten by the user?**: Yes
 
+Version 0.4.8 or higher.
+
 The library is designed to be used in both RTOS and Bare-metal solutions. Furthermore, it supports multi-slave architectures. So when the complexity of the code increases the concurrency issue between task/process increases too.
 
 By default, the library includes a very simple "mutex" implementation that will work in simple scenarios. However, it must be replaced by user code when the application complexity increases. For example, if RTOS is used this functions must be overwritten using an RTOS mutex or semaphore.
