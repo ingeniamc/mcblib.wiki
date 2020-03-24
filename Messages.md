@@ -62,7 +62,7 @@ Cyclic messages have been designed to get a high update loop rate of critical ta
 
 1. Mapping the desired registers. This procedure configures the slaves to synchronize the data into the frames. The functions Mcb\_TxMap and Mcb\_RxMap returns a pointer to these frames so the user is able to use exchanged data as standard variables.
 2. Enabling cyclic mode into the slave. Mcb\_SetCyclicMode is the responsible of enabling the cyclic capabilities of the slave
-3. Calling cyclic process periodically. The cycle of the communications is fully managed by the master, so the user is the responsible of calling periodically the Mcb\_CyclicProcess.
+3. Calling cyclic process periodically. The cycle of the communications is fully managed by the master, so the user is the responsible of calling periodically the Mcb\_CyclicProcess (Mcb\_CyclicProcessLatch and Mcb\_CyclicFrameProcess from version 0.4.8. or higher). 
 
 Once the cyclic mode is enabled, the configuration messages are transmitted through cyclic messages so special function must be activated in order to keep configuration messages active.
 
