@@ -110,6 +110,20 @@ MCB protocol has been designed to decrease the utilization of the CPU as much as
 
 ---
 
+#### Mcb_CyclicFrameProcess
+
+**Declaration:** mcb_usr.h
+
+**Definition:** mcb_intf.c
+
+**Should be overwritten by the user?**: No
+
+This function process the received cyclic buffer.
+
+It **must** be called in the user files and it is highly recommended to add it inside the transfer complete event from the communication interface used.  
+
+---
+
 #### Mcb_IntfSyncSignal
 
 Deprecated
