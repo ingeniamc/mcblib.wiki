@@ -106,22 +106,7 @@ Motion control bus is based on an SPI peripheral. The required configuration is:
 
 This function **must** be implemented in user files.
 
-MCB protocol has been designed to decrease the utilization of the CPU as much as possible. For that reason the frame sizes are fixed so the user is able to use DMA and other peripheral that frees the utilization of CPU for managing the frames.
-
----
-
-#### Mcb_CyclicFrameProcess
-
-**Declaration:** mcb_usr.h
-
-**Definition:** mcb_intf.c
-
-**Should be overwritten by the user?**: No
-
-Version 0.4.8 or higher.
-This function process the received cyclic buffer.
-
-It **must** be called in the user files and it is highly recommended to add it inside the transfer complete event from the communication interface used.  
+MCB protocol has been designed to decrease the utilization of the CPU as much as possible. For that reason the frame sizes are fixed so the user is able to use DMA and other peripheral that frees the utilization of CPU for managing the frames. 
 
 ---
 
