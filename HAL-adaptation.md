@@ -122,7 +122,7 @@ Deprecated
 
 **Definition:** mcb_usr.c
 
-**Should be overwritten by the user?**: Yes
+**Should be overwritten by the user?**: Optional in bare-metal solutions. Recommended in RTOS based applications.
 
 The library is designed to be used in both RTOS and Bare-metal solutions. Furthermore, it supports multi-slave architectures. So when the complexity of the code increases the concurrency issue between task/process increases too.
 
@@ -138,7 +138,7 @@ This function initializes the "mutex" element.
 
 **Definition:** mcb_usr.c
 
-**Should be overwritten by the user?**: Yes
+**Should be overwritten by the user?**: Optional in bare-metal solutions. Recommended in RTOS based applications.
 
 The library is designed to be used in both RTOS and Bare-metal solutions. Furthermore, it supports multi-slave architectures. So when the complexity of the code increases the concurrency issue between task/process increases too.
 
@@ -154,7 +154,7 @@ This function deinitializes the "mutex" element.
 
 **Definition:** mcb_usr.c
 
-**Should be overwritten by the user?**: Yes
+**Should be overwritten by the user?**: Optional in bare-metal solutions. Recommended in RTOS based applications.
 
 The library is designed to be used in both RTOS and Bare-metal solutions. Furthermore, it supports multi-slave architectures. So when the complexity of the code increases the concurrency issue between task/process increases too.
 
@@ -178,7 +178,7 @@ deprecated
 
 **Definition:** mcb_usr.c
 
-**Should be overwritten by the user?**: Yes
+**Should be overwritten by the user?**: Optional in bare-metal solutions. Recommended in RTOS based applications.
 
 The library is designed to be used in both RTOS and Bare-metal solutions. Furthermore, it supports multi-slave architectures. So when the complexity of the code increases the concurrency issue between task/process increases too.
 
